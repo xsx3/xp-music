@@ -1,0 +1,1 @@
+XP Music helps you discover songs and playlists by genre, mood, activity or natural-language description. It requires an internet connection, the XP Sky backend and Google sign-in. Search results link to Spotify and YouTube; previews use their official players where available. Favorites and preferences are stored on your device. No provider API keys are bundled in the app.

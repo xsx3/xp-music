@@ -38,3 +38,6 @@ Os players incorporados são fornecidos pelos próprios serviços, respeitando d
 Login Google validado em aparelho real, retorno ao app, validação de sessão e busca de músicas e playlists via servidor.
 
 Desenvolvido por [Estúdio XPSky](https://studio.xpsky.online/).
+
+## Licenca
+O codigo-fonte do cliente Android XP Music (Estudio XPSky) e licenciado sob GPL-3.0-only. O backend e as credenciais de provedores nao fazem parte deste repositorio.

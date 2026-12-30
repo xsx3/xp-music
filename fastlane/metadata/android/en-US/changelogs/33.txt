@@ -1,0 +1,1 @@
+Google sign-in and session validation; music and playlist discovery through the XP Sky backend.
